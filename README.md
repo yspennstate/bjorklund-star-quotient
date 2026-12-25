@@ -1,5 +1,7 @@
 # A homogeneous space with no nonconstant quasiharmonic functions
 
+Zenodo: [doi:10.5281/zenodo.24063849](https://doi.org/10.5281/zenodo.24063849) (all versions).
+
 Yitzchak Shmalo
 
 M. Björklund, in *Five remarks about random walks on groups* (arXiv:1406.0763, Appendix II, Problem 2), asks for a countable measured group (G, μ) and a subgroup H of infinite index such that G/H admits no nonconstant left μ-harmonic or μ-quasiharmonic functions.
